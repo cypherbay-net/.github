@@ -1,13 +1,33 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cypherbay-net/webchat/main/img/logo-full.png" alt="CypherBay" width="450">
+  <a href="https://cypherbay.net">
+    <img src="https://raw.githubusercontent.com/cypherbay-net/webchat/main/img/logo-full.png" alt="CypherBay" width="420">
+  </a>
 </p>
 
-# CypherBay
+<p align="center">
+  <strong>Privacy-first communication software. No accounts, no identities, no centralized trust.</strong>
+</p>
+
+<p align="center">
+  <a href="https://cypherbay.net"><img src="https://img.shields.io/badge/website-cypherbay.net-ff93b7?style=flat-square" alt="Website"></a>
+  <a href="https://github.com/cypherbay-net/webchat"><img src="https://img.shields.io/badge/repository-webchat-ff93b7?style=flat-square" alt="Repository"></a>
+  <a href="https://github.com/cypherbay-net/webchat/blob/main/LICENSE"><img src="https://img.shields.io/github/license/cypherbay-net/webchat?color=ff93b7&style=flat-square" alt="MIT"></a>
+  <img src="https://img.shields.io/badge/tracking-none-ff93b7?style=flat-square" alt="No tracking">
+</p>
+
+<p align="center">
+  <a href="https://cypherbay.net">Website</a> ·
+  <a href="https://github.com/cypherbay-net/webchat">Repository</a> ·
+  <a href="https://cypherbay.net/changelog.html">Changelog</a> ·
+  <a href="https://github.com/cypherbay-net/webchat/issues">Issues</a>
+</p>
+
+---
 
 CypherBay is an independent open-source organization dedicated to building privacy-first communication software.
 
-We focus on systems that deliberately avoid accounts, identities, and centralized trust.  
-Our work is guided by the belief that privacy is strongest when software is simple, transparent, and under the user’s control.
+We focus on systems that deliberately avoid accounts, identities, and centralized trust.
+Our work is guided by the belief that privacy is strongest when software is simple, transparent, and under the user's control.
 
 ---
 
@@ -34,7 +54,9 @@ We are not a company, not a startup, and not backed by investors or advertisers.
 
 ## Projects
 
-- **[CypherBay Web Chat](https://github.com/cypherbay-net/webchat)** — anonymous, end-to-end encrypted web chat. No registration, no accounts, no logs. AES-256-GCM encryption, self-hostable, sessions auto-delete after one hour.
+| Project | Description | Links |
+|---|---|---|
+| **CypherBay Web Chat** | Anonymous, end-to-end encrypted web chat. No registration, no accounts, no logs. AES-256-GCM encryption, self-hostable, sessions auto-delete after one hour. | [Live](https://cypherbay.net) · [Repo](https://github.com/cypherbay-net/webchat) |
 
 ---
 
@@ -61,13 +83,13 @@ Every project follows strict principles:
 
 CypherBay follows a reduction-first approach.
 
-Less identity  
-Less metadata  
-Less abstraction  
+Less identity
+Less metadata
+Less abstraction
 
-More transparency  
-More control  
-More autonomy  
+More transparency
+More control
+More autonomy
 
 We prefer architectures that can be fully understood and audited over complex systems that require blind trust.
 
@@ -129,3 +151,7 @@ Project communication happens through:
 CypherBay is an active and evolving organization.
 
 While implementations may change, the core principles of privacy, simplicity, and transparency remain constant.
+
+<p align="center">
+  <sub><a href="https://cypherbay.net">cypherbay.net</a> · <a href="https://github.com/cypherbay-net/webchat">github.com/cypherbay-net/webchat</a></sub>
+</p>
