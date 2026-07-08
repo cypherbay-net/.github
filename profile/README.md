@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cypherbay-net/webchat/main/img/logo-full.png" alt="CypherBay" width="450">
+</p>
+
 # CypherBay
 
 CypherBay is an independent open-source organization dedicated to building privacy-first communication software.
@@ -25,6 +29,12 @@ We are:
 - Advocates of self-hosting and user autonomy
 
 We are not a company, not a startup, and not backed by investors or advertisers.
+
+---
+
+## Projects
+
+- **[CypherBay Web Chat](https://github.com/cypherbay-net/webchat)** — anonymous, end-to-end encrypted web chat. No registration, no accounts, no logs. AES-256-GCM encryption, self-hostable, sessions auto-delete after one hour.
 
 ---
 
@@ -98,6 +108,8 @@ If you value:
 - Honest technical documentation
 
 you are welcome to participate.
+
+Start with the [CypherBay Web Chat repository](https://github.com/cypherbay-net/webchat) — issues and pull requests are open.
 
 ---
 
