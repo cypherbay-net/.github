@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://cypherbay.net">
-    <img src="https://raw.githubusercontent.com/cypherbay-net/webchat/main/img/logo-full.png" alt="CypherBay" width="420">
+    <img src="https://raw.githubusercontent.com/cypherbay-net/webchat/main/img/logo-full.gif" alt="CypherBay" width="420">
   </a>
 </p>
 
