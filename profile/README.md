@@ -57,6 +57,7 @@ We are not a company, not a startup, and not backed by investors or advertisers.
 | Project | Description | Links |
 |---|---|---|
 | **CypherBay Web Chat** | Anonymous, end-to-end encrypted web chat. No registration, no accounts, no logs. AES-256-GCM encryption, self-hostable, sessions auto-delete after one hour. | [Live](https://cypherbay.net) · [Repo](https://github.com/cypherbay-net/webchat) |
+| **CypherBay CLI** | CypherBay's CLI client, written in python|[Repo](https://github.com/cypherbay-net/cypherbay-cli) |
 
 ---
 
